@@ -5,9 +5,12 @@ updates:
     schedule:
       interval: weekly
     ignore:
+      # Minitest 6 requires Ruby 3.2+, and Ruby 3.1 is still supported.
+      # Ignore by version range: the semver-major update-type filter did not
+      # stop a requirement update to ~> 6.1 (Gemfile.lock is not committed).
       - dependency-name: "minitest"
-        update-types:
-          - "version-update:semver-major"
+        versions:
+          - ">= 6"
 
   - package-ecosystem: github-actions
     directory: "/"
