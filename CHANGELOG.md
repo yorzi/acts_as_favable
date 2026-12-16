@@ -4,6 +4,8 @@ All notable changes to this project are documented here.
 
 ## Unreleased
 
+- Require multi-factor authentication for gem pushes, yanks, and owner changes (`rubygems_mfa_required` metadata).
+
 ## 2.1.0 - 2026-09-21
 
 - Establish Rails 7.2 as the minimum supported Rails version; compatibility with it is intentional and covered by CI.
